@@ -31,9 +31,10 @@ are set through `smcfan(8)` with `pfexec(1)` and the rights profile "Apple
 SMC Fan Control" (both from the applesmc driver); they are hidden where
 `smcfan` cannot set the fans.
 
-Profiles (by SMBIOS product name): Mac Pro (Late 2013, MacPro6,1) and the
-iMacs of 2011 to 2013; the iMac cards are chosen from the keys the SMC
-offers. Other machines get the cards without a drawing. All drawings are
+Profiles (by SMBIOS product name): Mac Pro (Late 2013, MacPro6,1), the
+iMacs of 2011 to 2013 and the MacBook Pros of 2016 and 2017
+(MacBookPro13,x and 14,x); the iMac and MacBook Pro cards are chosen from
+the keys the SMC offers. Other machines get the cards without a drawing. All drawings are
 the project's own.
 
 ## Requirements
