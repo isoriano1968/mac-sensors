@@ -37,6 +37,16 @@
   </screenshots>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="1.3" date="2026-12-07">
+      <description>
+        <p>The kernel sensors are read through a small helper,
+        ksensor-read, run with pfexec and the rights profile "Mac Sensors",
+        which the console user gets through "Console User"; the GTK
+        application itself runs without privileges. Fan presets Auto, Cool,
+        Cooler and Max through smcfan, where the SMC driver can set the
+        fans.</p>
+      </description>
+    </release>
     <release version="1.2" date="2026-11-13">
       <description>
         <p>iMac (21.5-inch, Late 2013) profile: graphics in the CPU, mainboard

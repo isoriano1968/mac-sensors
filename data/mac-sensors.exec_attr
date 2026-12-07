@@ -1,0 +1,1 @@
+Mac Sensors:solaris:cmd:::@LIBDIR@/mac-sensors/ksensor-read:privs=file_dac_read,sys_devices
